@@ -1,0 +1,6 @@
+com\mycompany\hospitalsystem\ReportManager.class
+com\mycompany\hospitalsystem\BedManager.class
+com\mycompany\hospitalsystem\Inpatient.class
+com\mycompany\hospitalsystem\HospitalSystem.class
+com\mycompany\hospitalsystem\Patient.class
+com\mycompany\hospitalsystem\PatientCategory.class
